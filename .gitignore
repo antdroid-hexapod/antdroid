@@ -1,0 +1,11 @@
+node_modules/
+dist/
+build/
+install/
+log/
+__pycache__/
+*.pyc
+.pio/
+.pytest_cache/
+.vscode/
+.DS_Store

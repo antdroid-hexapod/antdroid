@@ -1,0 +1,74 @@
+services:
+  # Profile "sim": ROS 2 Jazzy + rosbridge WebSocket + Three.js simulator (no hardware required)
+  ros2-sim:
+    profiles: ["sim"]
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    container_name: antdroid-ros2-sim
+    restart: unless-stopped
+    ports:
+      - "9090:9090"   # rosbridge_server WebSocket
+    environment:
+      - ROS_DOMAIN_ID=${ROS_DOMAIN_ID:-0}
+      - RMW_IMPLEMENTATION=${RMW_IMPLEMENTATION:-rmw_fastrtps_cpp}
+    command: ["ros2", "launch", "antdroid_bringup", "sim.launch.py"]
+
+  simulator:
+    profiles: ["sim"]
+    image: node:22-alpine
+    container_name: antdroid-simulator
+    working_dir: /app
+    volumes:
+      - ../simulator:/app
+    ports:
+      - "5173:5173"
+    environment:
+      - VITE_ROSBRIDGE_URL=ws://localhost:9090
+    command: ["sh", "-c", "npm install && npm run dev -- --host 0.0.0.0 --port 5173"]
+    depends_on:
+      - ros2-sim
+
+  # Profile "robot": Physical Raspberry Pi 4 + Arduino Mega 2560 + USB camera + gamepad
+  robot:
+    profiles: ["robot"]
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    container_name: antdroid-robot
+    restart: unless-stopped
+    network_mode: host
+    privileged: true
+    group_add:
+      - dialout
+      - video
+      - input
+    devices:
+      - "${ANTDROID_SERIAL_DEV:-/dev/antdroid_mega}:/dev/antdroid_mega"
+    volumes:
+      - /dev:/dev
+    environment:
+      - ROS_DOMAIN_ID=${ROS_DOMAIN_ID:-0}
+      - RMW_IMPLEMENTATION=${RMW_IMPLEMENTATION:-rmw_fastrtps_cpp}
+      - ANTDROID_SERIAL_PORT=/dev/antdroid_mega
+      - ANTDROID_BAUD=115200
+    command: ["ros2", "launch", "antdroid_bringup", "robot.launch.py"]
+
+  # Profile "dev": Interactive development shell with source mounted
+  dev:
+    profiles: ["dev"]
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    container_name: antdroid-dev
+    stdin_open: true
+    tty: true
+    network_mode: host
+    volumes:
+      - ..:/workspace
+      - ../ros2_ws/src:/ros2_ws/src
+    environment:
+      - ROS_DOMAIN_ID=${ROS_DOMAIN_ID:-0}
+      - RMW_IMPLEMENTATION=${RMW_IMPLEMENTATION:-rmw_fastrtps_cpp}
+    working_dir: /ros2_ws
+    command: ["/bin/bash"]

@@ -1,0 +1,2495 @@
+{
+  "source_dir": "C:\\Users\\Usuario\\Documents\\Proyectos\\AntDroid\\antdroid-hardware-master\\stl",
+  "output_dirs": [
+    "hardware/meshes",
+    "simulator/public/meshes",
+    "ros2_ws/src/antdroid_description/meshes"
+  ],
+  "reference_configuration_h": {
+    "CoxaLength": 54,
+    "FemurLength": 70,
+    "TibiaLength": 155,
+    "CoxaOffsetX": 78,
+    "CoxaOffsetY": 55,
+    "MiddleCoxaOffsetY": 78
+  },
+  "meshes": {
+    "base_inferior.stl": {
+      "source_rel": "cuerpo/Base inferior.stl",
+      "source_format": "ascii",
+      "source_size_bytes": 6497162,
+      "binary_size_bytes": 1163884,
+      "triangle_count": 23276,
+      "unique_vertex_count": 11620,
+      "bbox_min_mm": [
+        -97.814,
+        -98.0,
+        -7.0
+      ],
+      "bbox_max_mm": [
+        97.814,
+        98.0,
+        1.0
+      ],
+      "center_mm": [
+        0.0,
+        0.0,
+        -3.0
+      ],
+      "size_mm": [
+        195.629,
+        196.0,
+        8.0
+      ]
+    },
+    "base_superior_rpi2.stl": {
+      "source_rel": "cuerpo/Base superior RPI2.stl",
+      "source_format": "ascii",
+      "source_size_bytes": 5162673,
+      "binary_size_bytes": 948284,
+      "triangle_count": 18964,
+      "unique_vertex_count": 9404,
+      "bbox_min_mm": [
+        -97.814,
+        -98.0,
+        -1.0
+      ],
+      "bbox_max_mm": [
+        97.814,
+        98.0,
+        7.0
+      ],
+      "center_mm": [
+        0.0,
+        0.0,
+        3.0
+      ],
+      "size_mm": [
+        195.629,
+        196.0,
+        8.0
+      ]
+    },
+    "separador_cuerpo.stl": {
+      "source_rel": "cuerpo/Separador cuerpo.stl",
+      "source_format": "ascii",
+      "source_size_bytes": 785329,
+      "binary_size_bytes": 144284,
+      "triangle_count": 2884,
+      "unique_vertex_count": 1440,
+      "bbox_min_mm": [
+        -12.475,
+        -46.877,
+        3.5
+      ],
+      "bbox_max_mm": [
+        46.475,
+        15.137,
+        11.5
+      ],
+      "center_mm": [
+        17.0,
+        -15.87,
+        7.5
+      ],
+      "size_mm": [
+        58.95,
+        62.014,
+        8.0
+      ]
+    },
+    "soporte_camara.stl": {
+      "source_rel": "cuerpo/Soporte camara.stl",
+      "source_format": "binary",
+      "source_size_bytes": 124484,
+      "binary_size_bytes": 124484,
+      "triangle_count": 2488,
+      "unique_vertex_count": 1236,
+      "bbox_min_mm": [
+        73.5,
+        67.513,
+        0.0
+      ],
+      "bbox_max_mm": [
+        115.5,
+        126.487,
+        14.0
+      ],
+      "center_mm": [
+        94.5,
+        97.0,
+        7.0
+      ],
+      "size_mm": [
+        42.0,
+        58.975,
+        14.0
+      ]
+    },
+    "coxa.stl": {
+      "source_rel": "pata/Coxa.stl",
+      "source_format": "ascii",
+      "source_size_bytes": 758349,
+      "binary_size_bytes": 135884,
+      "triangle_count": 2716,
+      "unique_vertex_count": 1340,
+      "bbox_min_mm": [
+        -60.225,
+        -13.369,
+        -17.25
+      ],
+      "bbox_max_mm": [
+        27.25,
+        13.369,
+        37.25
+      ],
+      "center_mm": [
+        -16.488,
+        0.0,
+        10.0
+      ],
+      "size_mm": [
+        87.475,
+        26.738,
+        54.5
+      ]
+    },
+    "femur.stl": {
+      "source_rel": "pata/Femur.stl",
+      "source_format": "ascii",
+      "source_size_bytes": 776006,
+      "binary_size_bytes": 142584,
+      "triangle_count": 2850,
+      "unique_vertex_count": 1411,
+      "bbox_min_mm": [
+        -47.796,
+        -17.266,
+        0.0
+      ],
+      "bbox_max_mm": [
+        47.796,
+        12.796,
+        4.0
+      ],
+      "center_mm": [
+        0.0,
+        -2.235,
+        2.0
+      ],
+      "size_mm": [
+        95.592,
+        30.062,
+        4.0
+      ]
+    },
+    "femur_simetria.stl": {
+      "source_rel": "pata/Femur simetria.stl",
+      "source_format": "ascii",
+      "source_size_bytes": 776035,
+      "binary_size_bytes": 142584,
+      "triangle_count": 2850,
+      "unique_vertex_count": 1411,
+      "bbox_min_mm": [
+        -47.796,
+        -12.796,
+        0.0
+      ],
+      "bbox_max_mm": [
+        47.796,
+        17.266,
+        4.0
+      ],
+      "center_mm": [
+        0.0,
+        2.235,
+        2.0
+      ],
+      "size_mm": [
+        95.592,
+        30.062,
+        4.0
+      ]
+    },
+    "separador_pata.stl": {
+      "source_rel": "pata/Separador.stl",
+      "source_format": "ascii",
+      "source_size_bytes": 76004,
+      "binary_size_bytes": 13684,
+      "triangle_count": 272,
+      "unique_vertex_count": 136,
+      "bbox_min_mm": [
+        -22.55,
+        -9.6,
+        -3.2
+      ],
+      "bbox_max_mm": [
+        22.55,
+        -3.2,
+        3.2
+      ],
+      "center_mm": [
+        0.0,
+        -6.4,
+        0.0
+      ],
+      "size_mm": [
+        45.1,
+        6.4,
+        6.4
+      ]
+    },
+    "tibia.stl": {
+      "source_rel": "pata/Tibia.stl",
+      "source_format": "ascii",
+      "source_size_bytes": 4786900,
+      "binary_size_bytes": 857884,
+      "triangle_count": 17156,
+      "unique_vertex_count": 8570,
+      "bbox_min_mm": [
+        -51.629,
+        -38.442,
+        -0.0
+      ],
+      "bbox_max_mm": [
+        156.064,
+        16.488,
+        27.0
+      ],
+      "center_mm": [
+        52.218,
+        -10.977,
+        13.5
+      ],
+      "size_mm": [
+        207.693,
+        54.929,
+        27.0
+      ]
+    },
+    "tapa_servo.stl": {
+      "source_rel": "996R/Tapa servo.stl",
+      "source_format": "ascii",
+      "source_size_bytes": 514142,
+      "binary_size_bytes": 94484,
+      "triangle_count": 1888,
+      "unique_vertex_count": 938,
+      "bbox_min_mm": [
+        -20.5,
+        -10.25,
+        0.0
+      ],
+      "bbox_max_mm": [
+        20.5,
+        10.25,
+        9.0
+      ],
+      "center_mm": [
+        0.0,
+        0.0,
+        4.5
+      ],
+      "size_mm": [
+        41.0,
+        20.5,
+        9.0
+      ]
+    }
+  },
+  "geometry_analysis": {
+    "base_inferior.stl": {
+      "thin_axis": "z",
+      "bbox_center_raw": [
+        0.0,
+        0.0,
+        -3.0
+      ],
+      "plate_plane_axes": [
+        "x",
+        "y"
+      ],
+      "plate_center_uw": [
+        0.0,
+        0.0
+      ],
+      "top_thin_axis_levels": [
+        {
+          "coord": -1.0,
+          "vertex_count": 2630
+        },
+        {
+          "coord": -2.5,
+          "vertex_count": 2408
+        },
+        {
+          "coord": 1.0,
+          "vertex_count": 892
+        },
+        {
+          "coord": -1.1,
+          "vertex_count": 735
+        },
+        {
+          "coord": -7.0,
+          "vertex_count": 512
+        },
+        {
+          "coord": -1.5,
+          "vertex_count": 454
+        },
+        {
+          "coord": -1.3,
+          "vertex_count": 452
+        },
+        {
+          "coord": -1.8,
+          "vertex_count": 443
+        }
+      ],
+      "total_small_holes_count": 8,
+      "total_big_holes_count": 22,
+      "big_holes": [
+        {
+          "raw_u": -77.76,
+          "raw_w": -54.32,
+          "rel_u": -77.76,
+          "rel_w": -54.32,
+          "radius": 6.56,
+          "diameter": 13.11,
+          "vertex_count": 90
+        },
+        {
+          "raw_u": -77.82,
+          "raw_w": -54.49,
+          "rel_u": -77.82,
+          "rel_w": -54.49,
+          "radius": 5.5,
+          "diameter": 11.0,
+          "vertex_count": 55
+        },
+        {
+          "raw_u": -77.82,
+          "raw_w": -54.49,
+          "rel_u": -77.82,
+          "rel_w": -54.49,
+          "radius": 2.53,
+          "diameter": 5.06,
+          "vertex_count": 36
+        },
+        {
+          "raw_u": -77.76,
+          "raw_w": 54.32,
+          "rel_u": -77.76,
+          "rel_w": 54.32,
+          "radius": 6.56,
+          "diameter": 13.11,
+          "vertex_count": 91
+        },
+        {
+          "raw_u": -77.82,
+          "raw_w": 54.49,
+          "rel_u": -77.82,
+          "rel_w": 54.49,
+          "radius": 5.5,
+          "diameter": 11.0,
+          "vertex_count": 55
+        },
+        {
+          "raw_u": -77.82,
+          "raw_w": 54.49,
+          "rel_u": -77.82,
+          "rel_w": 54.49,
+          "radius": 2.53,
+          "diameter": 5.06,
+          "vertex_count": 36
+        },
+        {
+          "raw_u": -36.8,
+          "raw_w": 24.15,
+          "rel_u": -36.8,
+          "rel_w": 24.15,
+          "radius": 3.0,
+          "diameter": 6.0,
+          "vertex_count": 56
+        },
+        {
+          "raw_u": -35.5,
+          "raw_w": -24.15,
+          "rel_u": -35.5,
+          "rel_w": -24.15,
+          "radius": 3.0,
+          "diameter": 6.0,
+          "vertex_count": 56
+        },
+        {
+          "raw_u": 0.0,
+          "raw_w": -79.28,
+          "rel_u": 0.0,
+          "rel_w": -79.28,
+          "radius": 6.43,
+          "diameter": 12.85,
+          "vertex_count": 59
+        },
+        {
+          "raw_u": 0.0,
+          "raw_w": -78.0,
+          "rel_u": 0.0,
+          "rel_w": -78.0,
+          "radius": 5.5,
+          "diameter": 11.0,
+          "vertex_count": 54
+        },
+        {
+          "raw_u": 0.0,
+          "raw_w": 78.0,
+          "rel_u": 0.0,
+          "rel_w": 78.0,
+          "radius": 5.5,
+          "diameter": 11.0,
+          "vertex_count": 54
+        },
+        {
+          "raw_u": 0.0,
+          "raw_w": 79.28,
+          "rel_u": 0.0,
+          "rel_w": 79.28,
+          "radius": 6.43,
+          "diameter": 12.85,
+          "vertex_count": 59
+        },
+        {
+          "raw_u": 15.2,
+          "raw_w": -9.0,
+          "rel_u": 15.2,
+          "rel_w": -9.0,
+          "radius": 3.04,
+          "diameter": 6.07,
+          "vertex_count": 94
+        },
+        {
+          "raw_u": 15.2,
+          "raw_w": 19.0,
+          "rel_u": 15.2,
+          "rel_w": 19.0,
+          "radius": 3.04,
+          "diameter": 6.07,
+          "vertex_count": 94
+        },
+        {
+          "raw_u": 39.4,
+          "raw_w": -24.15,
+          "rel_u": 39.4,
+          "rel_w": -24.15,
+          "radius": 3.0,
+          "diameter": 6.0,
+          "vertex_count": 76
+        },
+        {
+          "raw_u": 45.7,
+          "raw_w": 24.15,
+          "rel_u": 45.7,
+          "rel_w": 24.15,
+          "radius": 3.0,
+          "diameter": 6.0,
+          "vertex_count": 73
+        },
+        {
+          "raw_u": 77.76,
+          "raw_w": -54.32,
+          "rel_u": 77.76,
+          "rel_w": -54.32,
+          "radius": 6.56,
+          "diameter": 13.11,
+          "vertex_count": 91
+        },
+        {
+          "raw_u": 77.82,
+          "raw_w": -54.49,
+          "rel_u": 77.82,
+          "rel_w": -54.49,
+          "radius": 5.5,
+          "diameter": 11.0,
+          "vertex_count": 56
+        },
+        {
+          "raw_u": 77.82,
+          "raw_w": -54.49,
+          "rel_u": 77.82,
+          "rel_w": -54.49,
+          "radius": 2.53,
+          "diameter": 5.06,
+          "vertex_count": 36
+        },
+        {
+          "raw_u": 77.76,
+          "raw_w": 54.32,
+          "rel_u": 77.76,
+          "rel_w": 54.32,
+          "radius": 6.56,
+          "diameter": 13.11,
+          "vertex_count": 90
+        },
+        {
+          "raw_u": 77.82,
+          "raw_w": 54.49,
+          "rel_u": 77.82,
+          "rel_w": 54.49,
+          "radius": 5.5,
+          "diameter": 11.0,
+          "vertex_count": 57
+        },
+        {
+          "raw_u": 77.82,
+          "raw_w": 54.49,
+          "rel_u": 77.82,
+          "rel_w": 54.49,
+          "radius": 2.53,
+          "diameter": 5.06,
+          "vertex_count": 36
+        }
+      ],
+      "outer_big_holes": [
+        {
+          "raw_u": -77.76,
+          "raw_w": -54.32,
+          "rel_u": -77.76,
+          "rel_w": -54.32,
+          "radius": 6.56,
+          "diameter": 13.11,
+          "vertex_count": 90
+        },
+        {
+          "raw_u": -77.82,
+          "raw_w": -54.49,
+          "rel_u": -77.82,
+          "rel_w": -54.49,
+          "radius": 5.5,
+          "diameter": 11.0,
+          "vertex_count": 55
+        },
+        {
+          "raw_u": -77.82,
+          "raw_w": -54.49,
+          "rel_u": -77.82,
+          "rel_w": -54.49,
+          "radius": 2.53,
+          "diameter": 5.06,
+          "vertex_count": 36
+        },
+        {
+          "raw_u": -77.76,
+          "raw_w": 54.32,
+          "rel_u": -77.76,
+          "rel_w": 54.32,
+          "radius": 6.56,
+          "diameter": 13.11,
+          "vertex_count": 91
+        },
+        {
+          "raw_u": -77.82,
+          "raw_w": 54.49,
+          "rel_u": -77.82,
+          "rel_w": 54.49,
+          "radius": 5.5,
+          "diameter": 11.0,
+          "vertex_count": 55
+        },
+        {
+          "raw_u": -77.82,
+          "raw_w": 54.49,
+          "rel_u": -77.82,
+          "rel_w": 54.49,
+          "radius": 2.53,
+          "diameter": 5.06,
+          "vertex_count": 36
+        },
+        {
+          "raw_u": -36.8,
+          "raw_w": 24.15,
+          "rel_u": -36.8,
+          "rel_w": 24.15,
+          "radius": 3.0,
+          "diameter": 6.0,
+          "vertex_count": 56
+        },
+        {
+          "raw_u": -35.5,
+          "raw_w": -24.15,
+          "rel_u": -35.5,
+          "rel_w": -24.15,
+          "radius": 3.0,
+          "diameter": 6.0,
+          "vertex_count": 56
+        },
+        {
+          "raw_u": 0.0,
+          "raw_w": -79.28,
+          "rel_u": 0.0,
+          "rel_w": -79.28,
+          "radius": 6.43,
+          "diameter": 12.85,
+          "vertex_count": 59
+        },
+        {
+          "raw_u": 0.0,
+          "raw_w": -78.0,
+          "rel_u": 0.0,
+          "rel_w": -78.0,
+          "radius": 5.5,
+          "diameter": 11.0,
+          "vertex_count": 54
+        },
+        {
+          "raw_u": 0.0,
+          "raw_w": 78.0,
+          "rel_u": 0.0,
+          "rel_w": 78.0,
+          "radius": 5.5,
+          "diameter": 11.0,
+          "vertex_count": 54
+        },
+        {
+          "raw_u": 0.0,
+          "raw_w": 79.28,
+          "rel_u": 0.0,
+          "rel_w": 79.28,
+          "radius": 6.43,
+          "diameter": 12.85,
+          "vertex_count": 59
+        },
+        {
+          "raw_u": 39.4,
+          "raw_w": -24.15,
+          "rel_u": 39.4,
+          "rel_w": -24.15,
+          "radius": 3.0,
+          "diameter": 6.0,
+          "vertex_count": 76
+        },
+        {
+          "raw_u": 45.7,
+          "raw_w": 24.15,
+          "rel_u": 45.7,
+          "rel_w": 24.15,
+          "radius": 3.0,
+          "diameter": 6.0,
+          "vertex_count": 73
+        },
+        {
+          "raw_u": 77.76,
+          "raw_w": -54.32,
+          "rel_u": 77.76,
+          "rel_w": -54.32,
+          "radius": 6.56,
+          "diameter": 13.11,
+          "vertex_count": 91
+        },
+        {
+          "raw_u": 77.82,
+          "raw_w": -54.49,
+          "rel_u": 77.82,
+          "rel_w": -54.49,
+          "radius": 5.5,
+          "diameter": 11.0,
+          "vertex_count": 56
+        },
+        {
+          "raw_u": 77.82,
+          "raw_w": -54.49,
+          "rel_u": 77.82,
+          "rel_w": -54.49,
+          "radius": 2.53,
+          "diameter": 5.06,
+          "vertex_count": 36
+        },
+        {
+          "raw_u": 77.76,
+          "raw_w": 54.32,
+          "rel_u": 77.76,
+          "rel_w": 54.32,
+          "radius": 6.56,
+          "diameter": 13.11,
+          "vertex_count": 90
+        },
+        {
+          "raw_u": 77.82,
+          "raw_w": 54.49,
+          "rel_u": 77.82,
+          "rel_w": 54.49,
+          "radius": 5.5,
+          "diameter": 11.0,
+          "vertex_count": 57
+        },
+        {
+          "raw_u": 77.82,
+          "raw_w": 54.49,
+          "rel_u": 77.82,
+          "rel_w": 54.49,
+          "radius": 2.53,
+          "diameter": 5.06,
+          "vertex_count": 36
+        }
+      ],
+      "small_holes_sample": [
+        {
+          "raw_u": -36.8,
+          "raw_w": 24.15,
+          "rel_u": -36.8,
+          "rel_w": 24.15,
+          "radius": 1.25,
+          "diameter": 2.5,
+          "vertex_count": 26
+        },
+        {
+          "raw_u": -35.5,
+          "raw_w": -24.15,
+          "rel_u": -35.5,
+          "rel_w": -24.15,
+          "radius": 1.25,
+          "diameter": 2.5,
+          "vertex_count": 26
+        },
+        {
+          "raw_u": 0.0,
+          "raw_w": -78.0,
+          "rel_u": 0.0,
+          "rel_w": -78.0,
+          "radius": 2.25,
+          "diameter": 4.5,
+          "vertex_count": 34
+        },
+        {
+          "raw_u": 0.0,
+          "raw_w": 78.0,
+          "rel_u": 0.0,
+          "rel_w": 78.0,
+          "radius": 2.25,
+          "diameter": 4.5,
+          "vertex_count": 34
+        },
+        {
+          "raw_u": 39.4,
+          "raw_w": -24.15,
+          "rel_u": 39.4,
+          "rel_w": -24.15,
+          "radius": 1.25,
+          "diameter": 2.5,
+          "vertex_count": 26
+        },
+        {
+          "raw_u": 45.7,
+          "raw_w": 24.15,
+          "rel_u": 45.7,
+          "rel_w": 24.15,
+          "radius": 1.25,
+          "diameter": 2.5,
+          "vertex_count": 26
+        }
+      ],
+      "large_loops": [
+        {
+          "raw_u": 19.89,
+          "raw_w": -49.08,
+          "rel_u": 19.89,
+          "rel_w": -49.08,
+          "size_u": 32.98,
+          "size_w": 45.01,
+          "vertex_count": 4
+        },
+        {
+          "raw_u": 40.91,
+          "raw_w": -46.87,
+          "rel_u": 40.91,
+          "rel_w": -46.87,
+          "size_u": 62.5,
+          "size_w": 39.23,
+          "vertex_count": 32
+        },
+        {
+          "raw_u": 40.84,
+          "raw_w": -46.94,
+          "rel_u": 40.84,
+          "rel_w": -46.94,
+          "size_u": 62.21,
+          "size_w": 38.94,
+          "vertex_count": 38
+        },
+        {
+          "raw_u": -40.15,
+          "raw_w": 47.45,
+          "rel_u": -40.15,
+          "rel_w": 47.45,
+          "size_u": 63.83,
+          "size_w": 40.54,
+          "vertex_count": 33
+        },
+        {
+          "raw_u": -40.12,
+          "raw_w": 47.58,
+          "rel_u": -40.12,
+          "rel_w": 47.58,
+          "size_u": 63.63,
+          "size_w": 40.14,
+          "vertex_count": 39
+        },
+        {
+          "raw_u": -56.53,
+          "raw_w": 37.47,
+          "rel_u": -56.53,
+          "rel_w": 37.47,
+          "size_u": 32.26,
+          "size_w": 23.81,
+          "vertex_count": 4
+        },
+        {
+          "raw_u": 38.07,
+          "raw_w": -62.57,
+          "rel_u": 38.07,
+          "rel_w": -62.57,
+          "size_u": 65.28,
+          "size_w": 21.53,
+          "vertex_count": 35
+        },
+        {
+          "raw_u": 37.94,
+          "raw_w": -62.23,
+          "rel_u": 37.94,
+          "rel_w": -62.23,
+          "size_u": 63.82,
+          "size_w": 20.8,
+          "vertex_count": 37
+        },
+        {
+          "raw_u": -39.81,
+          "raw_w": -47.93,
+          "rel_u": -39.81,
+          "rel_w": -47.93,
+          "size_u": 64.24,
+          "size_w": 40.52,
+          "vertex_count": 38
+        },
+        {
+          "raw_u": -39.81,
+          "raw_w": -47.72,
+          "rel_u": -39.81,
+          "rel_w": -47.72,
+          "size_u": 64.42,
+          "size_w": 41.16,
+          "vertex_count": 34
+        },
+        {
+          "raw_u": -20.49,
+          "raw_w": -48.0,
+          "rel_u": -20.49,
+          "rel_w": -48.0,
+          "size_u": 36.02,
+          "size_w": 47.51,
+          "vertex_count": 26
+        },
+        {
+          "raw_u": -38.07,
+          "raw_w": -62.58,
+          "rel_u": -38.07,
+          "rel_w": -62.58,
+          "size_u": 65.29,
+          "size_w": 21.55,
+          "vertex_count": 36
+        },
+        {
+          "raw_u": -37.92,
+          "raw_w": -62.23,
+          "rel_u": -37.92,
+          "rel_w": -62.23,
+          "size_u": 63.81,
+          "size_w": 20.81,
+          "vertex_count": 37
+        },
+        {
+          "raw_u": 57.89,
+          "raw_w": -37.45,
+          "rel_u": 57.89,
+          "rel_w": -37.45,
+          "size_u": 29.87,
+          "size_w": 23.53,
+          "vertex_count": 4
+        },
+        {
+          "raw_u": 42.57,
+          "raw_w": 45.26,
+          "rel_u": 42.57,
+          "rel_w": 45.26,
+          "size_u": 57.26,
+          "size_w": 35.76,
+          "vertex_count": 36
+        },
+        {
+          "raw_u": 42.56,
+          "raw_w": 45.43,
+          "rel_u": 42.56,
+          "rel_w": 45.43,
+          "size_u": 57.39,
+          "size_w": 35.56,
+          "vertex_count": 30
+        },
+        {
+          "raw_u": -18.53,
+          "raw_w": 49.08,
+          "rel_u": -18.53,
+          "rel_w": 49.08,
+          "size_u": 30.67,
+          "size_w": 44.8,
+          "vertex_count": 4
+        },
+        {
+          "raw_u": -55.86,
+          "raw_w": -37.49,
+          "rel_u": -55.86,
+          "rel_w": -37.49,
+          "size_u": 33.47,
+          "size_w": 23.94,
+          "vertex_count": 4
+        },
+        {
+          "raw_u": 38.07,
+          "raw_w": 62.58,
+          "rel_u": 38.07,
+          "rel_w": 62.58,
+          "size_u": 65.29,
+          "size_w": 21.55,
+          "vertex_count": 36
+        },
+        {
+          "raw_u": 37.92,
+          "raw_w": 62.23,
+          "rel_u": 37.92,
+          "rel_w": 62.23,
+          "size_u": 63.81,
+          "size_w": 20.81,
+          "vertex_count": 37
+        },
+        {
+          "raw_u": -38.07,
+          "raw_w": 62.57,
+          "rel_u": -38.07,
+          "rel_w": 62.57,
+          "size_u": 65.28,
+          "size_w": 21.53,
+          "vertex_count": 35
+        },
+        {
+          "raw_u": -37.94,
+          "raw_w": 62.23,
+          "rel_u": -37.94,
+          "rel_w": 62.23,
+          "size_u": 63.82,
+          "size_w": 20.8,
+          "vertex_count": 37
+        }
+      ],
+      "mg996r_wall_pairs": [],
+      "density_probe": {
+        "corner_78_55": [
+          {
+            "pos": [
+              78,
+              55
+            ],
+            "wall_tri_hits_r12mm": 377
+          },
+          {
+            "pos": [
+              78,
+              -55
+            ],
+            "wall_tri_hits_r12mm": 365
+          },
+          {
+            "pos": [
+              -78,
+              55
+            ],
+            "wall_tri_hits_r12mm": 358
+          },
+          {
+            "pos": [
+              -78,
+              -55
+            ],
+            "wall_tri_hits_r12mm": 357
+          }
+        ],
+        "middle_0_55": [
+          {
+            "pos": [
+              0,
+              55
+            ],
+            "wall_tri_hits_r12mm": 0
+          },
+          {
+            "pos": [
+              0,
+              -55
+            ],
+            "wall_tri_hits_r12mm": 0
+          }
+        ],
+        "middle_0_78": [
+          {
+            "pos": [
+              0,
+              78
+            ],
+            "wall_tri_hits_r12mm": 357
+          },
+          {
+            "pos": [
+              0,
+              -78
+            ],
+            "wall_tri_hits_r12mm": 356
+          }
+        ],
+        "corner_55_78": [
+          {
+            "pos": [
+              55,
+              78
+            ],
+            "wall_tri_hits_r12mm": 35
+          },
+          {
+            "pos": [
+              55,
+              -78
+            ],
+            "wall_tri_hits_r12mm": 35
+          },
+          {
+            "pos": [
+              -55,
+              78
+            ],
+            "wall_tri_hits_r12mm": 35
+          },
+          {
+            "pos": [
+              -55,
+              -78
+            ],
+            "wall_tri_hits_r12mm": 35
+          }
+        ],
+        "middle_55_0": [
+          {
+            "pos": [
+              55,
+              0
+            ],
+            "wall_tri_hits_r12mm": 0
+          },
+          {
+            "pos": [
+              -55,
+              0
+            ],
+            "wall_tri_hits_r12mm": 0
+          }
+        ],
+        "middle_78_0": [
+          {
+            "pos": [
+              78,
+              0
+            ],
+            "wall_tri_hits_r12mm": 2
+          },
+          {
+            "pos": [
+              -78,
+              0
+            ],
+            "wall_tri_hits_r12mm": 2
+          }
+        ]
+      },
+      "long_walls_38_45mm": [
+        {
+          "mid_u": 56.94,
+          "mid_w": -39.27,
+          "len": 38.79,
+          "angle_deg": 141.7
+        },
+        {
+          "mid_u": -55.45,
+          "mid_w": 39.25,
+          "len": 41.25,
+          "angle_deg": 143.5
+        },
+        {
+          "mid_u": -56.35,
+          "mid_w": 37.37,
+          "len": 39.68,
+          "angle_deg": 143.5
+        },
+        {
+          "mid_u": -54.99,
+          "mid_w": -39.35,
+          "len": 41.91,
+          "angle_deg": 35.6
+        },
+        {
+          "mid_u": 41.56,
+          "mid_w": 0.13,
+          "len": 39.93,
+          "angle_deg": 82.6
+        },
+        {
+          "mid_u": 43.55,
+          "mid_w": -0.13,
+          "len": 41.61,
+          "angle_deg": 82.6
+        },
+        {
+          "mid_u": -35.14,
+          "mid_w": 0.03,
+          "len": 41.22,
+          "angle_deg": 91.5
+        },
+        {
+          "mid_u": 57.72,
+          "mid_w": -37.34,
+          "len": 37.61,
+          "angle_deg": 141.7
+        },
+        {
+          "mid_u": -55.74,
+          "mid_w": -37.37,
+          "len": 41.6,
+          "angle_deg": 35.6
+        },
+        {
+          "mid_u": -37.19,
+          "mid_w": -0.03,
+          "len": 41.61,
+          "angle_deg": 91.5
+        }
+      ]
+    },
+    "base_superior_rpi2.stl": {
+      "thin_axis": "z",
+      "bbox_center_raw": [
+        0.0,
+        0.0,
+        3.0
+      ],
+      "plate_plane_axes": [
+        "x",
+        "y"
+      ],
+      "plate_center_uw": [
+        0.0,
+        0.0
+      ],
+      "top_thin_axis_levels": [
+        {
+          "coord": 1.0,
+          "vertex_count": 3450
+        },
+        {
+          "coord": 3.0,
+          "vertex_count": 2138
+        },
+        {
+          "coord": -1.0,
+          "vertex_count": 1496
+        },
+        {
+          "coord": 7.0,
+          "vertex_count": 880
+        },
+        {
+          "coord": 2.6,
+          "vertex_count": 240
+        },
+        {
+          "coord": 2.2,
+          "vertex_count": 240
+        },
+        {
+          "coord": 1.9,
+          "vertex_count": 240
+        },
+        {
+          "coord": 1.6,
+          "vertex_count": 240
+        }
+      ],
+      "total_small_holes_count": 4,
+      "total_big_holes_count": 16,
+      "big_holes": [
+        {
+          "raw_u": -77.82,
+          "raw_w": -54.49,
+          "rel_u": -77.82,
+          "rel_w": -54.49,
+          "radius": 10.8,
+          "diameter": 21.6,
+          "vertex_count": 74
+        },
+        {
+          "raw_u": -77.82,
+          "raw_w": -54.49,
+          "rel_u": -77.82,
+          "rel_w": -54.49,
+          "radius": 3.25,
+          "diameter": 6.5,
+          "vertex_count": 42
+        },
+        {
+          "raw_u": -77.82,
+          "raw_w": 54.49,
+          "rel_u": -77.82,
+          "rel_w": 54.49,
+          "radius": 10.8,
+          "diameter": 21.6,
+          "vertex_count": 74
+        },
+        {
+          "raw_u": -77.82,
+          "raw_w": 54.49,
+          "rel_u": -77.82,
+          "rel_w": 54.49,
+          "radius": 3.25,
+          "diameter": 6.5,
+          "vertex_count": 42
+        },
+        {
+          "raw_u": -29.0,
+          "raw_w": -24.5,
+          "rel_u": -29.0,
+          "rel_w": -24.5,
+          "radius": 3.04,
+          "diameter": 6.08,
+          "vertex_count": 100
+        },
+        {
+          "raw_u": -29.0,
+          "raw_w": 24.5,
+          "rel_u": -29.0,
+          "rel_w": 24.5,
+          "radius": 3.04,
+          "diameter": 6.08,
+          "vertex_count": 100
+        },
+        {
+          "raw_u": 0.0,
+          "raw_w": -78.0,
+          "rel_u": 0.0,
+          "rel_w": -78.0,
+          "radius": 10.8,
+          "diameter": 21.6,
+          "vertex_count": 74
+        },
+        {
+          "raw_u": 0.0,
+          "raw_w": -78.0,
+          "rel_u": 0.0,
+          "rel_w": -78.0,
+          "radius": 3.25,
+          "diameter": 6.5,
+          "vertex_count": 42
+        },
+        {
+          "raw_u": 0.0,
+          "raw_w": 78.0,
+          "rel_u": 0.0,
+          "rel_w": 78.0,
+          "radius": 10.8,
+          "diameter": 21.6,
+          "vertex_count": 74
+        },
+        {
+          "raw_u": 0.0,
+          "raw_w": 78.0,
+          "rel_u": 0.0,
+          "rel_w": 78.0,
+          "radius": 3.25,
+          "diameter": 6.5,
+          "vertex_count": 42
+        },
+        {
+          "raw_u": 29.0,
+          "raw_w": -24.5,
+          "rel_u": 29.0,
+          "rel_w": -24.5,
+          "radius": 3.04,
+          "diameter": 6.08,
+          "vertex_count": 100
+        },
+        {
+          "raw_u": 29.0,
+          "raw_w": 24.5,
+          "rel_u": 29.0,
+          "rel_w": 24.5,
+          "radius": 3.04,
+          "diameter": 6.08,
+          "vertex_count": 100
+        },
+        {
+          "raw_u": 77.82,
+          "raw_w": -54.49,
+          "rel_u": 77.82,
+          "rel_w": -54.49,
+          "radius": 10.8,
+          "diameter": 21.6,
+          "vertex_count": 74
+        },
+        {
+          "raw_u": 77.82,
+          "raw_w": -54.49,
+          "rel_u": 77.82,
+          "rel_w": -54.49,
+          "radius": 3.25,
+          "diameter": 6.5,
+          "vertex_count": 42
+        },
+        {
+          "raw_u": 77.82,
+          "raw_w": 54.49,
+          "rel_u": 77.82,
+          "rel_w": 54.49,
+          "radius": 10.8,
+          "diameter": 21.6,
+          "vertex_count": 74
+        },
+        {
+          "raw_u": 77.82,
+          "raw_w": 54.49,
+          "rel_u": 77.82,
+          "rel_w": 54.49,
+          "radius": 3.25,
+          "diameter": 6.5,
+          "vertex_count": 42
+        }
+      ],
+      "outer_big_holes": [
+        {
+          "raw_u": -77.82,
+          "raw_w": -54.49,
+          "rel_u": -77.82,
+          "rel_w": -54.49,
+          "radius": 10.8,
+          "diameter": 21.6,
+          "vertex_count": 74
+        },
+        {
+          "raw_u": -77.82,
+          "raw_w": -54.49,
+          "rel_u": -77.82,
+          "rel_w": -54.49,
+          "radius": 3.25,
+          "diameter": 6.5,
+          "vertex_count": 42
+        },
+        {
+          "raw_u": -77.82,
+          "raw_w": 54.49,
+          "rel_u": -77.82,
+          "rel_w": 54.49,
+          "radius": 10.8,
+          "diameter": 21.6,
+          "vertex_count": 74
+        },
+        {
+          "raw_u": -77.82,
+          "raw_w": 54.49,
+          "rel_u": -77.82,
+          "rel_w": 54.49,
+          "radius": 3.25,
+          "diameter": 6.5,
+          "vertex_count": 42
+        },
+        {
+          "raw_u": -29.0,
+          "raw_w": -24.5,
+          "rel_u": -29.0,
+          "rel_w": -24.5,
+          "radius": 3.04,
+          "diameter": 6.08,
+          "vertex_count": 100
+        },
+        {
+          "raw_u": -29.0,
+          "raw_w": 24.5,
+          "rel_u": -29.0,
+          "rel_w": 24.5,
+          "radius": 3.04,
+          "diameter": 6.08,
+          "vertex_count": 100
+        },
+        {
+          "raw_u": 0.0,
+          "raw_w": -78.0,
+          "rel_u": 0.0,
+          "rel_w": -78.0,
+          "radius": 10.8,
+          "diameter": 21.6,
+          "vertex_count": 74
+        },
+        {
+          "raw_u": 0.0,
+          "raw_w": -78.0,
+          "rel_u": 0.0,
+          "rel_w": -78.0,
+          "radius": 3.25,
+          "diameter": 6.5,
+          "vertex_count": 42
+        },
+        {
+          "raw_u": 0.0,
+          "raw_w": 78.0,
+          "rel_u": 0.0,
+          "rel_w": 78.0,
+          "radius": 10.8,
+          "diameter": 21.6,
+          "vertex_count": 74
+        },
+        {
+          "raw_u": 0.0,
+          "raw_w": 78.0,
+          "rel_u": 0.0,
+          "rel_w": 78.0,
+          "radius": 3.25,
+          "diameter": 6.5,
+          "vertex_count": 42
+        },
+        {
+          "raw_u": 29.0,
+          "raw_w": -24.5,
+          "rel_u": 29.0,
+          "rel_w": -24.5,
+          "radius": 3.04,
+          "diameter": 6.08,
+          "vertex_count": 100
+        },
+        {
+          "raw_u": 29.0,
+          "raw_w": 24.5,
+          "rel_u": 29.0,
+          "rel_w": 24.5,
+          "radius": 3.04,
+          "diameter": 6.08,
+          "vertex_count": 100
+        },
+        {
+          "raw_u": 77.82,
+          "raw_w": -54.49,
+          "rel_u": 77.82,
+          "rel_w": -54.49,
+          "radius": 10.8,
+          "diameter": 21.6,
+          "vertex_count": 74
+        },
+        {
+          "raw_u": 77.82,
+          "raw_w": -54.49,
+          "rel_u": 77.82,
+          "rel_w": -54.49,
+          "radius": 3.25,
+          "diameter": 6.5,
+          "vertex_count": 42
+        },
+        {
+          "raw_u": 77.82,
+          "raw_w": 54.49,
+          "rel_u": 77.82,
+          "rel_w": 54.49,
+          "radius": 10.8,
+          "diameter": 21.6,
+          "vertex_count": 74
+        },
+        {
+          "raw_u": 77.82,
+          "raw_w": 54.49,
+          "rel_u": 77.82,
+          "rel_w": 54.49,
+          "radius": 3.25,
+          "diameter": 6.5,
+          "vertex_count": 42
+        }
+      ],
+      "small_holes_sample": [],
+      "large_loops": [],
+      "mg996r_wall_pairs": [
+        {
+          "rel_u": 77.82,
+          "rel_w": -10.68,
+          "wall_len": 39.86,
+          "wall_sep": 21.45,
+          "angle_deg": 90.0
+        },
+        {
+          "rel_u": 77.82,
+          "rel_w": 10.68,
+          "wall_len": 39.86,
+          "wall_sep": 21.45,
+          "angle_deg": 90.0
+        }
+      ],
+      "density_probe": {
+        "corner_78_55": [
+          {
+            "pos": [
+              78,
+              55
+            ],
+            "wall_tri_hits_r12mm": 392
+          },
+          {
+            "pos": [
+              78,
+              -55
+            ],
+            "wall_tri_hits_r12mm": 392
+          },
+          {
+            "pos": [
+              -78,
+              55
+            ],
+            "wall_tri_hits_r12mm": 392
+          },
+          {
+            "pos": [
+              -78,
+              -55
+            ],
+            "wall_tri_hits_r12mm": 392
+          }
+        ],
+        "middle_0_55": [
+          {
+            "pos": [
+              0,
+              55
+            ],
+            "wall_tri_hits_r12mm": 18
+          },
+          {
+            "pos": [
+              0,
+              -55
+            ],
+            "wall_tri_hits_r12mm": 18
+          }
+        ],
+        "middle_0_78": [
+          {
+            "pos": [
+              0,
+              78
+            ],
+            "wall_tri_hits_r12mm": 392
+          },
+          {
+            "pos": [
+              0,
+              -78
+            ],
+            "wall_tri_hits_r12mm": 392
+          }
+        ],
+        "corner_55_78": [
+          {
+            "pos": [
+              55,
+              78
+            ],
+            "wall_tri_hits_r12mm": 35
+          },
+          {
+            "pos": [
+              55,
+              -78
+            ],
+            "wall_tri_hits_r12mm": 35
+          },
+          {
+            "pos": [
+              -55,
+              78
+            ],
+            "wall_tri_hits_r12mm": 35
+          },
+          {
+            "pos": [
+              -55,
+              -78
+            ],
+            "wall_tri_hits_r12mm": 35
+          }
+        ],
+        "middle_55_0": [
+          {
+            "pos": [
+              55,
+              0
+            ],
+            "wall_tri_hits_r12mm": 2
+          },
+          {
+            "pos": [
+              -55,
+              0
+            ],
+            "wall_tri_hits_r12mm": 2
+          }
+        ],
+        "middle_78_0": [
+          {
+            "pos": [
+              78,
+              0
+            ],
+            "wall_tri_hits_r12mm": 6
+          },
+          {
+            "pos": [
+              -78,
+              0
+            ],
+            "wall_tri_hits_r12mm": 270
+          }
+        ]
+      },
+      "long_walls_38_45mm": [
+        {
+          "mid_u": 78.82,
+          "mid_w": 0.0,
+          "len": 39.0,
+          "angle_deg": 90.0
+        },
+        {
+          "mid_u": 76.82,
+          "mid_w": -21.36,
+          "len": 40.73,
+          "angle_deg": 90.0
+        },
+        {
+          "mid_u": -76.82,
+          "mid_w": -21.36,
+          "len": 40.73,
+          "angle_deg": 90.0
+        },
+        {
+          "mid_u": -76.82,
+          "mid_w": 21.36,
+          "len": 40.73,
+          "angle_deg": 90.0
+        },
+        {
+          "mid_u": 76.82,
+          "mid_w": 21.36,
+          "len": 40.73,
+          "angle_deg": 90.0
+        }
+      ]
+    },
+    "separador_cuerpo.stl": {
+      "holes_by_plane": {
+        "XY": [],
+        "XZ": [],
+        "YZ": []
+      },
+      "pivot_pair_candidates": {
+        "XY": [],
+        "XZ": [],
+        "YZ": []
+      },
+      "bbox_min": [
+        -12.475,
+        -46.877,
+        3.5
+      ],
+      "bbox_max": [
+        46.475,
+        15.137,
+        11.5
+      ]
+    },
+    "coxa.stl": {
+      "holes_by_plane": {
+        "XY": [
+          {
+            "c": [
+              -23.79,
+              5.0
+            ],
+            "d": 4.0,
+            "n": 53
+          },
+          {
+            "c": [
+              -23.79,
+              -5.0
+            ],
+            "d": 4.0,
+            "n": 53
+          },
+          {
+            "c": [
+              -23.75,
+              -5.0
+            ],
+            "d": 3.0,
+            "n": 28
+          },
+          {
+            "c": [
+              -23.75,
+              5.0
+            ],
+            "d": 3.0,
+            "n": 28
+          }
+        ],
+        "XZ": [
+          {
+            "c": [
+              -38.74,
+              -13.75
+            ],
+            "d": 4.0,
+            "n": 79
+          },
+          {
+            "c": [
+              -48.74,
+              -13.75
+            ],
+            "d": 4.0,
+            "n": 79
+          },
+          {
+            "c": [
+              -38.74,
+              33.75
+            ],
+            "d": 3.0,
+            "n": 29
+          },
+          {
+            "c": [
+              -48.74,
+              33.75
+            ],
+            "d": 3.0,
+            "n": 29
+          },
+          {
+            "c": [
+              -38.74,
+              -13.75
+            ],
+            "d": 3.0,
+            "n": 28
+          },
+          {
+            "c": [
+              -48.74,
+              -13.75
+            ],
+            "d": 3.0,
+            "n": 28
+          }
+        ],
+        "YZ": []
+      },
+      "pivot_pair_candidates": {
+        "XY": [],
+        "XZ": [],
+        "YZ": []
+      },
+      "bbox_min": [
+        -60.225,
+        -13.369,
+        -17.25
+      ],
+      "bbox_max": [
+        27.25,
+        13.369,
+        37.25
+      ]
+    },
+    "femur.stl": {
+      "holes_by_plane": {
+        "XY": [
+          {
+            "c": [
+              35.0,
+              0.0
+            ],
+            "d": 21.6,
+            "n": 74
+          },
+          {
+            "c": [
+              -35.0,
+              0.0
+            ],
+            "d": 10.0,
+            "n": 50
+          },
+          {
+            "c": [
+              35.0,
+              0.0
+            ],
+            "d": 9.6,
+            "n": 50
+          },
+          {
+            "c": [
+              6.4,
+              -10.87
+            ],
+            "d": 6.0,
+            "n": 40
+          },
+          {
+            "c": [
+              -6.4,
+              -10.87
+            ],
+            "d": 6.0,
+            "n": 40
+          },
+          {
+            "c": [
+              6.4,
+              -10.87
+            ],
+            "d": 3.0,
+            "n": 28
+          },
+          {
+            "c": [
+              -6.4,
+              -10.87
+            ],
+            "d": 3.0,
+            "n": 28
+          },
+          {
+            "c": [
+              42.0,
+              0.0
+            ],
+            "d": 2.5,
+            "n": 26
+          },
+          {
+            "c": [
+              28.0,
+              0.0
+            ],
+            "d": 2.5,
+            "n": 26
+          },
+          {
+            "c": [
+              35.0,
+              -7.0
+            ],
+            "d": 2.5,
+            "n": 26
+          },
+          {
+            "c": [
+              35.0,
+              7.0
+            ],
+            "d": 2.5,
+            "n": 26
+          }
+        ],
+        "XZ": [
+          {
+            "c": [
+              29.03,
+              1.05
+            ],
+            "d": 2.99,
+            "n": 12
+          }
+        ],
+        "YZ": []
+      },
+      "pivot_pair_candidates": {
+        "XY": [
+          {
+            "a": {
+              "c": [
+                35.0,
+                0.0
+              ],
+              "d": 21.6,
+              "n": 74
+            },
+            "b": {
+              "c": [
+                -35.0,
+                0.0
+              ],
+              "d": 10.0,
+              "n": 50
+            },
+            "distance_mm": 70.0
+          },
+          {
+            "a": {
+              "c": [
+                -35.0,
+                0.0
+              ],
+              "d": 10.0,
+              "n": 50
+            },
+            "b": {
+              "c": [
+                35.0,
+                0.0
+              ],
+              "d": 9.6,
+              "n": 50
+            },
+            "distance_mm": 70.0
+          },
+          {
+            "a": {
+              "c": [
+                35.0,
+                0.0
+              ],
+              "d": 21.6,
+              "n": 74
+            },
+            "b": {
+              "c": [
+                -6.4,
+                -10.87
+              ],
+              "d": 6.0,
+              "n": 40
+            },
+            "distance_mm": 42.8
+          },
+          {
+            "a": {
+              "c": [
+                -35.0,
+                0.0
+              ],
+              "d": 10.0,
+              "n": 50
+            },
+            "b": {
+              "c": [
+                6.4,
+                -10.87
+              ],
+              "d": 6.0,
+              "n": 40
+            },
+            "distance_mm": 42.8
+          },
+          {
+            "a": {
+              "c": [
+                35.0,
+                0.0
+              ],
+              "d": 9.6,
+              "n": 50
+            },
+            "b": {
+              "c": [
+                -6.4,
+                -10.87
+              ],
+              "d": 6.0,
+              "n": 40
+            },
+            "distance_mm": 42.8
+          },
+          {
+            "a": {
+              "c": [
+                35.0,
+                0.0
+              ],
+              "d": 21.6,
+              "n": 74
+            },
+            "b": {
+              "c": [
+                6.4,
+                -10.87
+              ],
+              "d": 6.0,
+              "n": 40
+            },
+            "distance_mm": 30.6
+          },
+          {
+            "a": {
+              "c": [
+                -35.0,
+                0.0
+              ],
+              "d": 10.0,
+              "n": 50
+            },
+            "b": {
+              "c": [
+                -6.4,
+                -10.87
+              ],
+              "d": 6.0,
+              "n": 40
+            },
+            "distance_mm": 30.6
+          },
+          {
+            "a": {
+              "c": [
+                35.0,
+                0.0
+              ],
+              "d": 9.6,
+              "n": 50
+            },
+            "b": {
+              "c": [
+                6.4,
+                -10.87
+              ],
+              "d": 6.0,
+              "n": 40
+            },
+            "distance_mm": 30.6
+          }
+        ],
+        "XZ": [],
+        "YZ": []
+      },
+      "bbox_min": [
+        -47.796,
+        -17.266,
+        0.0
+      ],
+      "bbox_max": [
+        47.796,
+        12.796,
+        4.0
+      ]
+    },
+    "femur_simetria.stl": {
+      "holes_by_plane": {
+        "XY": [
+          {
+            "c": [
+              35.0,
+              0.0
+            ],
+            "d": 21.6,
+            "n": 74
+          },
+          {
+            "c": [
+              -35.0,
+              0.0
+            ],
+            "d": 10.0,
+            "n": 50
+          },
+          {
+            "c": [
+              35.0,
+              0.0
+            ],
+            "d": 9.6,
+            "n": 50
+          },
+          {
+            "c": [
+              6.4,
+              10.87
+            ],
+            "d": 6.0,
+            "n": 40
+          },
+          {
+            "c": [
+              -6.4,
+              10.87
+            ],
+            "d": 6.0,
+            "n": 40
+          },
+          {
+            "c": [
+              -6.4,
+              10.87
+            ],
+            "d": 3.0,
+            "n": 28
+          },
+          {
+            "c": [
+              6.4,
+              10.87
+            ],
+            "d": 3.0,
+            "n": 28
+          },
+          {
+            "c": [
+              35.0,
+              7.0
+            ],
+            "d": 2.5,
+            "n": 26
+          },
+          {
+            "c": [
+              28.0,
+              0.0
+            ],
+            "d": 2.5,
+            "n": 26
+          },
+          {
+            "c": [
+              42.0,
+              0.0
+            ],
+            "d": 2.5,
+            "n": 26
+          },
+          {
+            "c": [
+              35.0,
+              -7.0
+            ],
+            "d": 2.5,
+            "n": 26
+          }
+        ],
+        "XZ": [
+          {
+            "c": [
+              29.03,
+              1.05
+            ],
+            "d": 2.99,
+            "n": 12
+          }
+        ],
+        "YZ": []
+      },
+      "pivot_pair_candidates": {
+        "XY": [
+          {
+            "a": {
+              "c": [
+                35.0,
+                0.0
+              ],
+              "d": 21.6,
+              "n": 74
+            },
+            "b": {
+              "c": [
+                -35.0,
+                0.0
+              ],
+              "d": 10.0,
+              "n": 50
+            },
+            "distance_mm": 70.0
+          },
+          {
+            "a": {
+              "c": [
+                -35.0,
+                0.0
+              ],
+              "d": 10.0,
+              "n": 50
+            },
+            "b": {
+              "c": [
+                35.0,
+                0.0
+              ],
+              "d": 9.6,
+              "n": 50
+            },
+            "distance_mm": 70.0
+          },
+          {
+            "a": {
+              "c": [
+                35.0,
+                0.0
+              ],
+              "d": 21.6,
+              "n": 74
+            },
+            "b": {
+              "c": [
+                -6.4,
+                10.87
+              ],
+              "d": 6.0,
+              "n": 40
+            },
+            "distance_mm": 42.8
+          },
+          {
+            "a": {
+              "c": [
+                -35.0,
+                0.0
+              ],
+              "d": 10.0,
+              "n": 50
+            },
+            "b": {
+              "c": [
+                6.4,
+                10.87
+              ],
+              "d": 6.0,
+              "n": 40
+            },
+            "distance_mm": 42.8
+          },
+          {
+            "a": {
+              "c": [
+                35.0,
+                0.0
+              ],
+              "d": 9.6,
+              "n": 50
+            },
+            "b": {
+              "c": [
+                -6.4,
+                10.87
+              ],
+              "d": 6.0,
+              "n": 40
+            },
+            "distance_mm": 42.8
+          },
+          {
+            "a": {
+              "c": [
+                35.0,
+                0.0
+              ],
+              "d": 21.6,
+              "n": 74
+            },
+            "b": {
+              "c": [
+                6.4,
+                10.87
+              ],
+              "d": 6.0,
+              "n": 40
+            },
+            "distance_mm": 30.6
+          },
+          {
+            "a": {
+              "c": [
+                -35.0,
+                0.0
+              ],
+              "d": 10.0,
+              "n": 50
+            },
+            "b": {
+              "c": [
+                -6.4,
+                10.87
+              ],
+              "d": 6.0,
+              "n": 40
+            },
+            "distance_mm": 30.6
+          },
+          {
+            "a": {
+              "c": [
+                35.0,
+                0.0
+              ],
+              "d": 9.6,
+              "n": 50
+            },
+            "b": {
+              "c": [
+                6.4,
+                10.87
+              ],
+              "d": 6.0,
+              "n": 40
+            },
+            "distance_mm": 30.6
+          }
+        ],
+        "XZ": [],
+        "YZ": []
+      },
+      "bbox_min": [
+        -47.796,
+        -12.796,
+        0.0
+      ],
+      "bbox_max": [
+        47.796,
+        17.266,
+        4.0
+      ]
+    },
+    "tibia.stl": {
+      "holes_by_plane": {
+        "XY": [
+          {
+            "c": [
+              151.47,
+              0.12
+            ],
+            "d": 10.38,
+            "n": 60
+          },
+          {
+            "c": [
+              23.79,
+              -5.0
+            ],
+            "d": 4.0,
+            "n": 90
+          },
+          {
+            "c": [
+              23.79,
+              5.0
+            ],
+            "d": 4.0,
+            "n": 90
+          },
+          {
+            "c": [
+              -23.75,
+              5.0
+            ],
+            "d": 3.0,
+            "n": 29
+          },
+          {
+            "c": [
+              -23.75,
+              -5.0
+            ],
+            "d": 3.0,
+            "n": 29
+          },
+          {
+            "c": [
+              23.75,
+              5.0
+            ],
+            "d": 3.0,
+            "n": 28
+          },
+          {
+            "c": [
+              23.75,
+              -5.0
+            ],
+            "d": 3.0,
+            "n": 28
+          }
+        ],
+        "XZ": [],
+        "YZ": []
+      },
+      "pivot_pair_candidates": {
+        "XY": [
+          {
+            "a": {
+              "c": [
+                151.47,
+                0.12
+              ],
+              "d": 10.38,
+              "n": 60
+            },
+            "b": {
+              "c": [
+                23.79,
+                -5.0
+              ],
+              "d": 4.0,
+              "n": 90
+            },
+            "distance_mm": 127.78
+          },
+          {
+            "a": {
+              "c": [
+                151.47,
+                0.12
+              ],
+              "d": 10.38,
+              "n": 60
+            },
+            "b": {
+              "c": [
+                23.79,
+                5.0
+              ],
+              "d": 4.0,
+              "n": 90
+            },
+            "distance_mm": 127.77
+          }
+        ],
+        "XZ": [],
+        "YZ": []
+      },
+      "bbox_min": [
+        -51.629,
+        -38.442,
+        -0.0
+      ],
+      "bbox_max": [
+        156.064,
+        16.488,
+        27.0
+      ]
+    }
+  },
+  "totals": {
+    "mesh_count": 10,
+    "total_source_bytes": 20257084,
+    "total_binary_bytes": 3768040,
+    "compression_ratio": 5.38
+  }
+}
