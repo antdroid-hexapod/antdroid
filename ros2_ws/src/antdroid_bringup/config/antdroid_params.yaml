@@ -1,0 +1,49 @@
+# Centralized ROS 2 Jazzy parameter configuration for AntDroid
+
+antdroid_kinematics_node:
+  ros__parameters:
+    publish_rate_hz: 50.0
+    cmd_vel_timeout_s: 0.5
+    default_gait: 1              # 0=CUSTOM, 1=TRIPOD, 2=RIPPLE, 3=WAVE
+    step_height_mm: 30.0
+    foot_distance_mm: 120.0
+    body_height_mm: 110.0
+    cycle_period_s: 1.0
+    max_linear_speed_m_s: 0.08
+    max_angular_speed_rad_s: 0.6
+    enable_imu_stabilization: false
+    imu_gain: 1.0
+    imu_max_compensation_deg: 15.0
+    base_frame_id: "base_link"
+
+antdroid_hardware_bridge_node:
+  ros__parameters:
+    serial_port: "/dev/antdroid_mega"  # Fallback: "/dev/ttyACM0"
+    baud_rate: 115200
+    board_profile: "antdroid_shield"   # "antdroid_shield" | "proto_shield"
+    mock_hardware: false
+    heartbeat_period_s: 0.4
+    watchdog_timeout_ms: 1500
+    reconnect_interval_s: 2.0
+    battery:
+      divider_r1_ohms: 33000.0
+      divider_r2_ohms: 10000.0
+      cell_count: 3                    # 3S LiPo pack
+      low_voltage_v: 10.5
+      critical_voltage_v: 9.9
+      full_voltage_v: 12.6
+      nominal_voltage_v: 11.1
+
+antdroid_imu_node:
+  ros__parameters:
+    imu_type: "mpu6050"                # "mpu6050" | "bno055"
+    i2c_bus: 1
+    publish_rate_hz: 50.0
+    frame_id: "imu_link"
+
+antdroid_joy_teleop_node:
+  ros__parameters:
+    gamepad_profile: "ps4"             # "ps3" | "ps4" | "xbox"
+    max_linear_speed_m_s: 0.08
+    max_angular_speed_rad_s: 0.6
+    deadzone: 0.1

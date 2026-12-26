@@ -1,0 +1,127 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="antdroid">
+
+  <xacro:include filename="$(find antdroid_description)/urdf/leg.xacro"/>
+
+  <!-- Materials matching official AntDroid hardware renders -->
+  <material name="antdroid_aluminum">
+    <color rgba="0.72 0.74 0.77 1.0"/>
+  </material>
+  <material name="antdroid_red">
+    <color rgba="0.78 0.14 0.14 1.0"/>
+  </material>
+  <material name="antdroid_servo_black">
+    <color rgba="0.12 0.12 0.14 1.0"/>
+  </material>
+  <material name="antdroid_steel">
+    <color rgba="0.58 0.60 0.64 1.0"/>
+  </material>
+  <material name="antdroid_rubber">
+    <color rgba="0.18 0.18 0.20 1.0"/>
+  </material>
+  <material name="antdroid_pcb">
+    <color rgba="0.08 0.36 0.18 1.0"/>
+  </material>
+
+  <!--
+    Verified chassis dimensions from hardware/meshes/mesh_manifest.json:
+      - Corner mounts (LF/RF/LR/RR): (+/-77.82, +/-54.49) mm
+      - Middle mounts (LM/RM):       (0.0,    +/-78.00) mm  [MiddleCoxaOffsetY = 78.0 mm!]
+      - Plate vertical boss span:    54.5 mm (lower at -27.25 mm, upper at +27.25 mm)
+      - Nominal standing clearance:  110.0 mm (base_footprint -> base_link)
+  -->
+  <xacro:property name="corner_x"    value="0.07782"/>
+  <xacro:property name="corner_y"    value="0.05449"/>
+  <xacro:property name="middle_y"    value="0.07800"/>
+  <xacro:property name="plate_half"  value="0.02725"/>
+  <xacro:property name="stand_z"     value="0.110"/>
+
+  <!-- Ground projection frame -->
+  <link name="base_footprint"/>
+
+  <joint name="base_footprint_joint" type="fixed">
+    <parent link="base_footprint"/>
+    <child link="base_link"/>
+    <origin xyz="0 0 ${stand_z}" rpy="0 0 0"/>
+  </joint>
+
+  <!-- Main hexapod body chassis (X forward, Y left, Z up) -->
+  <link name="base_link">
+    <!-- Lower chassis plate -->
+    <visual>
+      <origin xyz="0 0 ${-plate_half}" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://antdroid_description/meshes/base_inferior.stl" scale="0.001 0.001 0.001"/>
+      </geometry>
+      <material name="antdroid_aluminum"/>
+    </visual>
+    <!-- Upper chassis plate (58 x 49 mm RPi 2/3/4 hole pattern) -->
+    <visual>
+      <origin xyz="0 0 ${plate_half}" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://antdroid_description/meshes/base_superior_rpi2.stl" scale="0.001 0.001 0.001"/>
+      </geometry>
+      <material name="antdroid_aluminum"/>
+    </visual>
+    <!-- Front camera bracket (soporte_camara.stl centered from raw bbox (94.5, 97.0, 7.0) mm) -->
+    <visual>
+      <origin xyz="0.088 -0.0945 -0.062" rpy="1.5707963267948966 0 1.5707963267948966"/>
+      <geometry>
+        <mesh filename="package://antdroid_description/meshes/soporte_camara.stl" scale="0.001 0.001 0.001"/>
+      </geometry>
+      <material name="antdroid_red"/>
+    </visual>
+    <!-- Simplified Raspberry Pi 4 PCB on upper plate -->
+    <visual>
+      <origin xyz="-0.005 0 0.038" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.085 0.056 0.002"/>
+      </geometry>
+      <material name="antdroid_pcb"/>
+    </visual>
+    <!-- Body collision approximation -->
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.098" length="0.068"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <mass value="0.950"/>
+      <inertia ixx="3.2e-3" ixy="0" ixz="0" iyy="3.2e-3" iyz="0" izz="5.4e-3"/>
+    </inertial>
+  </link>
+
+  <!-- Camera optical mount frame -->
+  <link name="camera_link"/>
+  <joint name="camera_joint" type="fixed">
+    <parent link="base_link"/>
+    <child link="camera_link"/>
+    <origin xyz="0.105 0 0.042" rpy="0 0 0"/>
+  </joint>
+
+  <link name="camera_optical_frame"/>
+  <joint name="camera_optical_joint" type="fixed">
+    <parent link="camera_link"/>
+    <child link="camera_optical_frame"/>
+    <origin xyz="0 0 0" rpy="-1.5707963267948966 0 -1.5707963267948966"/>
+  </joint>
+
+  <!-- IMU sensor frame -->
+  <link name="imu_link"/>
+  <joint name="imu_joint" type="fixed">
+    <parent link="base_link"/>
+    <child link="imu_link"/>
+    <origin xyz="0 0 0.015" rpy="0 0 0"/>
+  </joint>
+
+  <!-- Six articulated legs: LF(0), RF(1), LM(2), RM(3), LR(4), RR(5) -->
+  <xacro:antdroid_leg prefix="lf" parent="base_link" mount_x="${corner_x}"  mount_y="${corner_y}"  coxa_default="0.7853981633974483"/>
+  <xacro:antdroid_leg prefix="rf" parent="base_link" mount_x="${corner_x}"  mount_y="${-corner_y}" coxa_default="-0.7853981633974483"/>
+  <xacro:antdroid_leg prefix="lm" parent="base_link" mount_x="0.0"          mount_y="${middle_y}"  coxa_default="1.5707963267948966"/>
+  <xacro:antdroid_leg prefix="rm" parent="base_link" mount_x="0.0"          mount_y="${-middle_y}" coxa_default="-1.5707963267948966"/>
+  <xacro:antdroid_leg prefix="lr" parent="base_link" mount_x="${-corner_x}" mount_y="${corner_y}"  coxa_default="2.356194490192345"/>
+  <xacro:antdroid_leg prefix="rr" parent="base_link" mount_x="${-corner_x}" mount_y="${-corner_y}" coxa_default="-2.356194490192345"/>
+
+</robot>

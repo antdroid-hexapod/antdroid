@@ -1,0 +1,15 @@
+# Query, update, validate, or move to zero calibration offsets in Mega EEPROM
+uint8 CMD_QUERY=0
+uint8 CMD_SET=1
+uint8 CMD_VALIDATE=2
+uint8 CMD_GO_ZERO=3
+
+uint8 command
+uint8 leg
+uint8 joint
+uint8 angle_deg
+bool move_to_angle
+---
+bool success
+string message
+uint8[18] offsets_deg

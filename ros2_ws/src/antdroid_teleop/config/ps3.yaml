@@ -1,0 +1,38 @@
+# PlayStation 3 (DualShock 3 / Sixaxis) mapping for AntDroid joy_teleop_node
+antdroid_joy_teleop_node:
+  ros__parameters:
+    deadzone: 0.12
+    max_linear_x: 0.08
+    max_linear_y: 0.06
+    max_angular_z: 0.8
+    max_pitch_deg: 15.0
+    max_roll_deg: 15.0
+    step_height_mm: 30.0
+    body_height_step_mm: 10.0
+    foot_distance_step_mm: 10.0
+    invert_linear_x: false
+    invert_linear_y: false
+    invert_angular_z: false
+
+    # Left stick: walk; Right stick: yaw / balance (while holding L1)
+    axis_linear_x: 1
+    axis_linear_y: 0
+    axis_angular_z: 3
+    axis_balance_pitch: 4
+    axis_balance_roll: 3
+    axis_dpad_x: -1
+    axis_dpad_y: -1
+
+    # DualShock 3 button indices (standard Linux hid-sony)
+    btn_dpad_up: 13
+    btn_dpad_down: 14
+    btn_dpad_left: 15
+    btn_dpad_right: 16
+    btn_balance_mode: 4     # L1
+    btn_gait_tripod: 0      # Cross (X)
+    btn_gait_ripple: 1      # Circle (O)
+    btn_gait_wave: 2        # Triangle
+    btn_pose_attack: 3      # Square
+    btn_pose_hello: 5       # R1
+    btn_pose_stand: 9       # Start
+    btn_estop: 8            # Select

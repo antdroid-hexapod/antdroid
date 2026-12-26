@@ -1,0 +1,188 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+  <!--
+    Verified AntDroid leg geometry from hardware/meshes/mesh_manifest.json:
+      - Coxa length (vertical body pivot to femur servo shaft): 54.0 mm
+      - Coxa vertical boss span (between lower and upper plates): 54.5 mm (+/- 27.25 mm)
+      - Femur length (horn hole to knee hole): 70.00 mm exact
+      - Tibia length (knee servo axis to foot tip): 155.0 mm nominal (156.06 mm CAD tip)
+
+    Canonical right-handed joint sign convention (all 6 legs symmetric):
+      - Mount frame has +X pointing radially outward at coxa_default_angle, +Z up.
+      - {prefix}_coxa_joint  : axis (0,  0, 1) -> +angle swings CCW viewed from top. Limits [-45, +45] deg.
+      - {prefix}_femur_joint : axis (0, -1, 0) -> +angle raises femur UP above horizontal. Limits [-10, +100] deg.
+      - {prefix}_tibia_joint : mounted at rpy (0, +pi/2, 0) so 0 rad hangs straight DOWN (-Z, 90 deg L-shape).
+                               axis (0, -1, 0) -> +angle extends tibia outward (> 90 deg interior angle).
+                               Limits [-85, +85] deg.
+  -->
+
+  <xacro:property name="coxa_length"  value="0.054"/>
+  <xacro:property name="femur_length" value="0.070"/>
+  <xacro:property name="tibia_length" value="0.155"/>
+
+  <xacro:property name="coxa_limit"      value="0.7853981633974483"/>  <!-- 45 deg -->
+  <xacro:property name="femur_lower"     value="-0.17453292519943295"/> <!-- -10 deg -->
+  <xacro:property name="femur_upper"     value="1.7453292519943295"/>   <!-- +100 deg -->
+  <xacro:property name="tibia_limit"     value="1.4835298641951802"/>   <!-- 85 deg -->
+  <xacro:property name="servo_effort"    value="1.08"/>                 <!-- ~11 kg*cm MG996R -->
+  <xacro:property name="servo_velocity"  value="6.45"/>                 <!-- ~370 deg/s -->
+
+  <xacro:macro name="antdroid_leg" params="prefix parent mount_x mount_y mount_z:=0.0 coxa_default">
+
+    <!-- Fixed leg mount frame rotated to coxa neutral heading -->
+    <link name="${prefix}_mount_link"/>
+    <joint name="${prefix}_mount_joint" type="fixed">
+      <parent link="${parent}"/>
+      <child link="${prefix}_mount_link"/>
+      <origin xyz="${mount_x} ${mount_y} ${mount_z}" rpy="0 0 ${coxa_default}"/>
+    </joint>
+
+    <!-- Coxa link: raw STL vertical bosses at (-43.74, 0, -17.25..+37.25) mm -->
+    <link name="${prefix}_coxa_link">
+      <visual>
+        <origin xyz="0.04374 0 -0.010" rpy="0 0 0"/>
+        <geometry>
+          <mesh filename="package://antdroid_description/meshes/coxa.stl" scale="0.001 0.001 0.001"/>
+        </geometry>
+        <material name="antdroid_aluminum"/>
+      </visual>
+      <visual>
+        <!-- Simplified MG996R servo body inside coxa cavity -->
+        <origin xyz="0.04374 0 0.0" rpy="0 0 0"/>
+        <geometry>
+          <box size="0.0405 0.020 0.036"/>
+        </geometry>
+        <material name="antdroid_servo_black"/>
+      </visual>
+      <collision>
+        <origin xyz="0.027 0 0" rpy="0 0 0"/>
+        <geometry>
+          <box size="0.068 0.028 0.0545"/>
+        </geometry>
+      </collision>
+      <inertial>
+        <origin xyz="0.027 0 0" rpy="0 0 0"/>
+        <mass value="0.085"/>
+        <inertia ixx="2.5e-5" ixy="0" ixz="0" iyy="4.5e-5" iyz="0" izz="4.0e-5"/>
+      </inertial>
+    </link>
+
+    <joint name="${prefix}_coxa_joint" type="revolute">
+      <parent link="${prefix}_mount_link"/>
+      <child link="${prefix}_coxa_link"/>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <axis xyz="0 0 1"/>
+      <limit lower="${-coxa_limit}" upper="${coxa_limit}" effort="${servo_effort}" velocity="${servo_velocity}"/>
+      <dynamics damping="0.05" friction="0.02"/>
+    </joint>
+
+    <!-- Femur link: paired red plates (femur.stl & femur_simetria.stl), exact 70.0 mm hole span -->
+    <link name="${prefix}_femur_link">
+      <visual>
+        <origin xyz="0.035 0.02255 0" rpy="1.5707963267948966 0 3.141592653589793"/>
+        <geometry>
+          <mesh filename="package://antdroid_description/meshes/femur.stl" scale="0.001 0.001 0.001"/>
+        </geometry>
+        <material name="antdroid_red"/>
+      </visual>
+      <visual>
+        <origin xyz="0.035 -0.02255 0" rpy="-1.5707963267948966 0 3.141592653589793"/>
+        <geometry>
+          <mesh filename="package://antdroid_description/meshes/femur_simetria.stl" scale="0.001 0.001 0.001"/>
+        </geometry>
+        <material name="antdroid_red"/>
+      </visual>
+      <visual>
+        <origin xyz="0.0286 0.0 -0.01087" rpy="0 0 1.5707963267948966"/>
+        <geometry>
+          <mesh filename="package://antdroid_description/meshes/separador_pata.stl" scale="0.001 0.001 0.001"/>
+        </geometry>
+        <material name="antdroid_steel"/>
+      </visual>
+      <collision>
+        <origin xyz="0.035 0 0" rpy="0 0 0"/>
+        <geometry>
+          <box size="0.088 0.048 0.028"/>
+        </geometry>
+      </collision>
+      <inertial>
+        <origin xyz="0.035 0 0" rpy="0 0 0"/>
+        <mass value="0.090"/>
+        <inertia ixx="2.0e-5" ixy="0" ixz="0" iyy="5.5e-5" iyz="0" izz="5.5e-5"/>
+      </inertial>
+    </link>
+
+    <joint name="${prefix}_femur_joint" type="revolute">
+      <parent link="${prefix}_coxa_link"/>
+      <child link="${prefix}_femur_link"/>
+      <origin xyz="${coxa_length} 0 0" rpy="0 0 0"/>
+      <axis xyz="0 -1 0"/>
+      <limit lower="${femur_lower}" upper="${femur_upper}" effort="${servo_effort}" velocity="${servo_velocity}"/>
+      <dynamics damping="0.05" friction="0.02"/>
+    </joint>
+
+    <!-- Tibia link: raw STL servo centered at (0,0), Z in [0,27] mm, foot tip at (+156.06,-0.34,13.5) mm -->
+    <link name="${prefix}_tibia_link">
+      <visual>
+        <origin xyz="0 0.0135 0" rpy="1.5707963267948966 0 0"/>
+        <geometry>
+          <mesh filename="package://antdroid_description/meshes/tibia.stl" scale="0.001 0.001 0.001"/>
+        </geometry>
+        <material name="antdroid_aluminum"/>
+      </visual>
+      <visual>
+        <!-- Simplified MG996R knee servo body -->
+        <origin xyz="0.010 0 0" rpy="0 0 0"/>
+        <geometry>
+          <box size="0.0405 0.020 0.036"/>
+        </geometry>
+        <material name="antdroid_servo_black"/>
+      </visual>
+      <collision>
+        <origin xyz="0.0775 0 0" rpy="0 0 0"/>
+        <geometry>
+          <box size="0.165 0.028 0.032"/>
+        </geometry>
+      </collision>
+      <inertial>
+        <origin xyz="0.055 0 0" rpy="0 0 0"/>
+        <mass value="0.110"/>
+        <inertia ixx="1.5e-5" ixy="0" ixz="0" iyy="1.9e-4" iyz="0" izz="1.9e-4"/>
+      </inertial>
+    </link>
+
+    <joint name="${prefix}_tibia_joint" type="revolute">
+      <parent link="${prefix}_femur_link"/>
+      <child link="${prefix}_tibia_link"/>
+      <origin xyz="${femur_length} 0 0" rpy="0 1.5707963267948966 0"/>
+      <axis xyz="0 -1 0"/>
+      <limit lower="${-tibia_limit}" upper="${tibia_limit}" effort="${servo_effort}" velocity="${servo_velocity}"/>
+      <dynamics damping="0.05" friction="0.02"/>
+    </joint>
+
+    <!-- Foot tip frame at nominal 155.0 mm tibia length -->
+    <link name="${prefix}_foot_link">
+      <visual>
+        <origin xyz="0 0 0" rpy="0 0 0"/>
+        <geometry>
+          <sphere radius="0.006"/>
+        </geometry>
+        <material name="antdroid_rubber"/>
+      </visual>
+      <collision>
+        <origin xyz="0 0 0" rpy="0 0 0"/>
+        <geometry>
+          <sphere radius="0.006"/>
+        </geometry>
+      </collision>
+    </link>
+
+    <joint name="${prefix}_foot_joint" type="fixed">
+      <parent link="${prefix}_tibia_link"/>
+      <child link="${prefix}_foot_link"/>
+      <origin xyz="${tibia_length} 0 0" rpy="0 0 0"/>
+    </joint>
+
+  </xacro:macro>
+</robot>

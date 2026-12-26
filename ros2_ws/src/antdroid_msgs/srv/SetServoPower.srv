@@ -1,0 +1,5 @@
+# Enable or disable physical servo power rail (Arduino D13 / SERVO_ON)
+bool enable
+---
+bool success
+string message
