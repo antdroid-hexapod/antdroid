@@ -17,7 +17,7 @@ Esta documentación describe la arquitectura modernizada del hexápodo **AntDroi
 |  Raspberry Pi 4 (Ubuntu 24.04 LTS 64-bit + ROS 2 Jazzy)               |
 |  - antdroid_description : URDF/Xacro + mallas binarias STL            |
 |  - antdroid_kinematics  : IK/FK analítica + generadores de marcha     |
-|  - antdroid_bridge      : Driver serial ASCII+CRC-8 hacia Mega 2560   |
+|  - antdroid_hardware_bridge : Driver serial ASCII+CRC-8 hacia Mega     |
 |  - antdroid_teleop      : Teleoperación gamepad / teclado / web       |
 |  - antdroid_bringup     : Launch files (sim, robot, web)              |
 |  - v4l2_camera + web_video_server (opcional en modo robot)            |
@@ -66,11 +66,15 @@ Los valores fueron medidos directamente desde los archivos CAD exportados (`hard
 ## Flujo de datos y tópicos principales
 
 - `/cmd_vel` (`geometry_msgs/Twist`): velocidad lineal y angular de marcha.
-- `/antdroid/body_pose` (`geometry_msgs/Pose` o mensaje custom): altura y orientación del chasis.
-- `/joint_states` (`sensor_msgs/JointState`): los 18 ángulos articulares actuales/objetivo.
+- `/antdroid/gait` (`antdroid_msgs/Gait`): selección de marcha, secuencia y parámetros de paso.
+- `/antdroid/balance` (`antdroid_msgs/Balance`): orientación (`pitch`, `roll`, `yaw`) y traslación del cuerpo.
+- `/antdroid/pose_cmd` (`antdroid_msgs/PoseCommand`): posturas predefinidas (`STAND`, `LOW`, `MID`, `HIGH`, `ATTACK`, `SAY_HELLO`, `CALIBRATION_ZERO`).
+- `/antdroid/servo_targets` (`antdroid_msgs/ServoTargets`): 18 ángulos en décimas de grado enviados al puente serie.
+- `/joint_states` (`sensor_msgs/JointState`): los 18 ángulos articulares (50 Hz).
 - `/antdroid/battery` (`sensor_msgs/BatteryState`): telemetría de batería publicada a 2 Hz desde el Mega.
-- `/antdroid/servo_power` (`std_srvs/SetBool`): habilitación/corte de energía de servos (`D13`).
-- `/antdroid/estop` (`std_srvs/Trigger`): parada de emergencia inmediata (`S`).
+- `/antdroid/status` (`antdroid_msgs/HexapodStatus`): estado de potencia, calibración y watchdog.
+- `/antdroid/set_servo_power` (`antdroid_msgs/srv/SetServoPower`): habilitación/corte de energía de servos (`D13`).
+- `/antdroid/calibration_control` (`antdroid_msgs/srv/CalibrationControl`): consulta, ajuste y validación de calibración EEPROM.
 
 ## Estructura del repositorio
 

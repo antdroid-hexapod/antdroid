@@ -98,8 +98,8 @@ Detén el servicio del robot antes de flashear (si está activo), compila y sube
 ```bash
 sudo systemctl stop antdroid.service 2>/dev/null || true
 
-cd ~/antdroid/firmware
-arduino-cli compile --fqbn arduino:avr:mega .
+cd ~/antdroid/firmware/antdroid_mega_driver
+arduino-cli compile --fqbn arduino:avr:mega --libraries lib .
 arduino-cli upload -p /dev/antdroid_mega --fqbn arduino:avr:mega .
 ```
 

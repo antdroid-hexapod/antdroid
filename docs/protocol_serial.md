@@ -1,6 +1,6 @@
 # Protocolo Serial ASCII + CRC-8 (RPi 4 ↔ Arduino Mega 2560)
 
-La comunicación entre la Raspberry Pi 4 (`antdroid_bridge`) y el Arduino Mega 2560 utiliza tramas de texto ASCII delimitadas por salto de línea y protegidas con **CRC-8**.
+La comunicación entre la Raspberry Pi 4 (`antdroid_hardware_bridge`) y el Arduino Mega 2560 utiliza tramas de texto ASCII delimitadas por salto de línea y protegidas con **CRC-8**.
 
 ## Parámetros de enlace
 
@@ -59,7 +59,7 @@ Ejemplos verificados:
 | **Power** (`P`) | `P,<0\|1>` | Controla el pin **`D13` (`SERVO_ON`)**: `1` activa potencia de servos, `0` la corta. |
 | **Calibrate** (`C`) | `C,<leg>,<joint>,<angle_deg>,<move_flag>` | Ajusta la calibración EEPROM del servo indicado (`leg` ∈ `[0..5]`, `joint` ∈ `[0..2]` = Coxa/Fémur/Tibia, `angle_deg` ∈ `[10..170]`, `move_flag` `1` = mover al ángulo en vivo, `0` = solo guardar). |
 | **Read Calibration** (`Q`) | `Q` | Solicita al Mega la tabla completa de calibración guardada en EEPROM (responde con `D,...`). |
-| **Version** (`V`) | `V` | Solicita versión del firmware y configuración de placa activa (`antdroid-board` o `BOARD_PROTO_SHIELD`). |
+| **Validate Calib.** (`V`) | `V` | Escribe el byte mágico de validación en EEPROM (dirección `25 = 192`) marcando la calibración como completada. |
 | **E-STOP** (`S`) | `S` | Parada de emergencia inmediata: detiene las rampas de movimiento y corta la potencia de servos (`D13 = LOW`). |
 | **Heartbeat** (`H`) | `H` | Mantiene vivo el watchdog de 1500 ms cuando no se envían comandos `T`. |
 
